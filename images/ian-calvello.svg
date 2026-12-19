@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1128 106" role="img" aria-labelledby="artist">
+ <title id="artist">Ian Calvello</title>
+ <defs>
+  <linearGradient id="gold" x1=".19" y1="0" x2=".8" y2="1">
+   <stop stop-color="#f5b652"/><stop offset=".23" stop-color="#ffda8c"/><stop offset=".54" stop-color="#f2b555"/><stop offset=".78" stop-color="#ffda91"/><stop offset="1" stop-color="#f0b154"/>
+  </linearGradient>
+  <path id="A" d="M0 103 44 3H65L109 103H84L54.5 30 25 103ZM36 82 44 64H78L86 82Z"/>
+  <path id="L" d="M0 3H23V83H76L68 103H0Z"/>
+ </defs>
+ <g fill="url(#gold)" fill-rule="evenodd">
+  <path d="M0 3H23V103H0Z"/>
+  <use xlink:href="#A" x="45" fill-rule="nonzero"/>
+  <path d="M175 103V3H196L243 65V3H265V103H244L197 41V103Z"/>
+  <path d="M418 20 403 36Q393 22 376 22C358 22 345 35 345 53S358 84 376 84Q392 84 404 70L419 85Q402 105 375 105C344 105 321 83 321 53S344 1 375 1Q400 1 418 20Z"/>
+  <use xlink:href="#A" x="430" fill-rule="nonzero"/>
+  <use xlink:href="#L" x="560"/>
+  <path d="M625 3H651L680 76 709 3H734L691 103H669Z"/>
+  <path d="M753 3H829L821 23H776V43H819V62H776V83H829V103H753Z"/>
+  <use xlink:href="#L" x="854"/>
+  <use xlink:href="#L" x="942"/>
+  <path d="M1128 53C1128 83 1105 105 1074 105S1020 83 1020 53 1043 1 1074 1 1128 23 1128 53ZM1104 53C1104 35 1091 22 1074 22S1044 35 1044 53 1057 84 1074 84 1104 71 1104 53Z"/>
+ </g>
+</svg>

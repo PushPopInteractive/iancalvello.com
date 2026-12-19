@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ian Calvello — For What It’s Worth</title>
+<meta name="description" content="Preview For What It’s Worth, the debut album by Ian Calvello. Read the lyrics and the story behind the record.">
+<meta name="theme-color" content="#0b121a">
+<meta property="og:title" content="For What It’s Worth — Ian Calvello">
+<meta property="og:type" content="music.album">
+<meta property="og:image" content="https://iancalvello.com/images/album.webp">
+<link rel="icon" href="images/album.webp">
+<link rel="preload" href="images/album-title-mask.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="album.js" defer></script><script src="player.js" defer></script>
+</head>
+<body>
+<div class="stage" id="album">
+<div class="light" aria-hidden="true"></div>
+<header class="wrap">
+<a class="signature" href="#album" aria-label="Ian Calvello home"><img src="images/ian-calvello.svg" width="1128" height="106" alt="Ian Calvello"></a>
+<nav aria-label="Main">
+<a href="#album" class="active" id="musicLink">Music</a>
+<button data-lyrics>Lyrics</button>
+<a href="#about" id="aboutLink">About</a>
+</nav>
+<button class="share" id="share" aria-label="Share album"><i data-icon="share"></i><span>Share</span></button>
+</header>
+<main class="wrap hero">
+<div class="details">
+<div class="eyebrow">Debut album</div>
+<h1><img src="images/album-title.jpg" width="1408" height="608" alt="For What It’s Worth" fetchpriority="high"></h1>
+<div class="metadata"><a href="#about"><img src="images/ian.webp" width="32" height="32" alt="">Ian Calvello</a><b>·</b>14 tracks<b>·</b>57 min</div>
+<div class="actions">
+<button class="solid" id="playAlbum"><i data-icon="play"></i><span>Preview album</span></button>
+<a class="outline" href="#tracks"><i data-icon="list"></i>Tracklist</a>
+</div>
+<p class="soon"><span class="soonLabel">Full album coming soon to</span><span class="service"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>Spotify</span><span class="service"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg>Apple Music</span><span class="soonMore">and more</span></p>
+<a class="textlink notify" href="mailto:mail@iancalvello.com?subject=Tell%20me%20when%20For%20What%20It%E2%80%99s%20Worth%20is%20out"><i data-icon="mail"></i>Get an email when it’s out</a>
+</div>
+<button class="art" id="zoom" aria-label="Enlarge the album cover">
+<span class="vinyl" aria-hidden="true"><span></span></span>
+<span class="sleeve"><img src="images/album.webp" alt="For What It’s Worth, Ian Calvello singing into a golden microphone" fetchpriority="high"></span>
+</button>
+</main>
+</div>
+<section class="wrap tracks" id="tracks" aria-labelledby="trackTitle">
+<div class="sectionHead"><div><h2 id="trackTitle">Tracklist</h2><p class="clipHint">30-second previews</p></div>
+<div class="albumOptions"><button id="seeBack"><i data-icon="flip"></i>Back cover</button><button id="shuffle" aria-pressed="false"><i data-icon="shuffle"></i>Shuffle</button></div></div>
+<ol id="list"></ol>
+<p class="credits">Written, performed, programmed and recorded by Ian Calvello<b>·</b>Songs from 2009–2014</p>
+</section>
+<section class="wrap story" id="about" aria-labelledby="bioTitle">
+<img class="portrait" src="images/ian.webp" loading="lazy" alt="Ian Calvello at sunset">
+<div><h2 id="bioTitle" class="eyebrow">In my own words</h2>
+<p>I learned guitar from my wife back in high school.  We would sit on her living room floor with our acoustics and play Metallica together, badly (the badly being me).  It wasn't long after that that I started writing and recording originals on a Tascam 4-track in our college apartment.</p>
+<p>I just wanted my wife to be able to play my songs on her phone. Somehow that turned into digging through old emails, finding a lost song on a MiniDisc and picking 14 songs for my first album, For What It’s Worth.</p>
+<p>Each one of them is special to me in their own way. For example, “Hop Skip Jump” was written for my daughter when she was younger. She would get sad when we dropped her off at school, and it’s a reminder that I’m never far away. That’s her “Yay!” voice at the very end, an organic reaction recorded at the end of a demo I recorded.</p>
+<a class="textlink" href="#album">Back to the album <i data-icon="up"></i></a>
+</div>
+</section>
+<footer class="wrap"><span class="foot"><span>© 2026 Ian Calvello</span><span>Contact the artist: <a href="mailto:mail@iancalvello.com">mail@iancalvello.com</a></span></span><button id="footShare">Share album <i data-icon="share"></i></button></footer>
+<audio id="audio" preload="none"></audio>
+<section class="player" aria-label="Audio player">
+<div class="wrap controls">
+<div class="song"><img src="images/album.webp" width="50" height="50" alt=""><div aria-live="polite"><strong id="now">Drown</strong><span>30-second preview</span></div></div>
+<div class="transport">
+<button id="prev" aria-label="Previous preview"><i data-icon="prev"></i></button>
+<button id="play" aria-label="Play"><i data-icon="play"></i></button>
+<button id="next" aria-label="Next preview"><i data-icon="next"></i></button>
+</div>
+<div class="timeline"><span id="elapsed">0:00</span><div class="wave">
+<canvas id="bars" aria-hidden="true"></canvas><input id="seek" type="range" min="0" step="0.1" value="0" aria-label="Seek within preview">
+</div><span id="duration">0:30</span></div>
+<div class="tools">
+<button id="playerLyrics" data-lyrics aria-label="Show lyrics" title="Lyrics"><i data-icon="lyrics"></i></button>
+<button id="sound" aria-label="Mute"><i data-icon="volume"></i></button>
+<input type="range" id="volume" aria-label="Volume" min="0" max="1" step="0.01" value="1">
+</div>
+</div>
+</section>
+<dialog id="lyrics" aria-label="Lyrics">
+<div class="lyricTop"><span class="eyebrow">Lyrics</span><button class="close" aria-label="Close lyrics" data-close><i data-icon="close"></i></button></div>
+<div class="lyricNav"><button id="lyricPlay" aria-label="Play preview"><i data-icon="play"></i></button>
+<div class="selectSong"><select id="choose" aria-label="Choose song lyrics"></select><i data-icon="down"></i></div></div>
+<div class="lines" id="lines"></div>
+<div class="lyricBottom"><button id="follow" aria-pressed="true"><i data-icon="sync"></i>Follow lyrics</button><span>Tap a gold line to play</span></div>
+</dialog>
+<dialog id="artwork" aria-label="Album artwork"><button class="close" data-close aria-label="Close artwork"><i data-icon="close"></i></button><button id="turn" aria-label="Turn the sleeve over"><img id="side" src="images/album.webp" alt="Ian Calvello, For What It’s Worth"></button><button id="flip"><i data-icon="flip"></i><span>View back cover</span></button></dialog>
+<dialog id="sharing" aria-labelledby="shareTitle">
+<button class="close" data-close aria-label="Close share window"><i data-icon="close"></i></button>
+<h2 id="shareTitle">Share the album</h2>
+<div class="song"><img src="images/album.webp" width="64" height="64" alt=""><div><strong>For What It’s Worth</strong><span>Ian Calvello</span></div></div>
+<p id="private" hidden>This preview is private. The album link will work for listeners once the site is published.</p>
+<div class="copy"><input id="url" aria-label="Album link" readonly value="https://iancalvello.com/"><button class="solid" id="copy"><i data-icon="copy"></i><span>Copy link</span></button></div>
+</dialog>
+<div role="status" id="notice" hidden></div>
+</body></html>
