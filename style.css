@@ -252,16 +252,18 @@ header,nav{gap:14px}
 @media(max-width:360px){.hero{gap:18px;padding-top:16px}}
 @media(min-width:701px) and (max-width:790px){.actions .solid,.actions .outline{padding-inline:13px}}
 @media(min-width:881px) and (max-width:950px){.actions .solid,.actions .outline{padding-inline:18px}}
-.stream{display:flex;gap:12px;margin-top:30px;align-items:center}
-.stream a{justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:40px;background:var(--ivory);color:var(--bg);font:600 16px/1 Sans,sans-serif;white-space:nowrap}
+.stream{display:flex;gap:clamp(6px,2%,12px);margin-top:30px;align-items:center;max-width:min(490px,calc(100% - 18px));container-type:inline-size}
+.stream a{justify-content:center;flex:1 0 auto;gap:9px;min-height:52px;padding:0 8px;border-radius:40px;background:var(--ivory);color:var(--bg);font:600 16px/1 Sans,sans-serif;white-space:nowrap}
 .stream a:hover,.stream a:focus-visible{background:var(--light);transform:translateY(-1px)}
 .stream svg{width:23px;height:23px}
 .details .actions{margin-top:12px;gap:24px}
 .details .actions :is(.solid,.outline){min-width:0;min-height:44px;border:0;border-radius:0;padding:0;gap:8px;color:var(--gold);background:none;box-shadow:none;font-size:15px}
 .details .actions :is(.solid,.outline):hover{color:var(--light);transform:none}
-@media(max-width:960px){.stream{gap:9px;margin-top:22px}.stream a{min-height:48px;padding:0 16px;gap:8px;font-size:15px}.stream svg{width:21px;height:21px}}
-@media(max-width:700px){.stream{justify-content:center;margin-top:20px}.details .actions{margin-top:5px}}
-@media(max-width:370px),(min-width:701px) and (max-width:790px){.stream a{font-size:14px;padding-inline:12px;gap:6px}.stream svg{width:19px;height:19px}.details .actions{gap:18px}.details .actions :is(.solid,.outline){font-size:14px}}
+@media(max-width:960px){.stream{margin-top:22px}}
+@media(max-width:700px){.details{width:100%}.stream{margin:20px auto 0;max-width:430px}.details .actions{margin-top:5px}}
+@container (max-width:425px){.stream a{min-height:48px;gap:6px;font-size:14px}.stream svg{width:20px;height:20px}}
+@container (max-width:329px){.stream a{flex-direction:column;min-height:60px;gap:4px;font-size:13px;border-radius:16px}}
+@media(max-width:370px),(min-width:701px) and (max-width:790px){.details .actions{gap:18px}.details .actions :is(.solid,.outline){font-size:14px}}
 .credits{margin:22px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
 .credits b{margin:0 10px;color:#9e9281}
 .foot{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
