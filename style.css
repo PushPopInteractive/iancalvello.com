@@ -87,6 +87,11 @@ li.current .track,li.current .number{color:var(--gold)}
 .portrait{width:100%;box-shadow:0 14px 50px #0005}
 .story h2{margin:0 0 20px}
 .story p{font-size:clamp(16px,1.27vw,19px);line-height:1.7;color:#d0d4d8;margin:14px 0;max-width:58ch}
+.artist-links{margin:24px 0 6px;display:grid;gap:6px;color:var(--ivory);font-size:.875rem;font-weight:600;letter-spacing:.085em;text-transform:uppercase}
+.artist-links div{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.6em;line-height:1.7}
+.artist-links a{display:inline-block;color:var(--gold);text-decoration:underline;text-underline-offset:.24em;text-decoration-color:#f1c17470}
+.artist-links a:is(:hover,:focus-visible){color:var(--light);text-decoration-color:currentColor}
+@media(max-width:480px),(min-width:701px) and (max-width:800px){.artist-links{gap:14px}.artist-links div{flex-direction:column}}
 .textlink{color:var(--gold);display:inline-flex;margin-top:10px}
 .textlink svg{width:17px}
 footer{column-gap:16px;border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:14px}
@@ -247,15 +252,27 @@ header,nav{gap:14px}
 @media(max-width:360px){.hero{gap:18px;padding-top:16px}}
 @media(min-width:701px) and (max-width:790px){.actions .solid,.actions .outline{padding-inline:13px}}
 @media(min-width:881px) and (max-width:950px){.actions .solid,.actions .outline{padding-inline:18px}}
-.soon{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:26px 0 0;color:#a9aeb4;font-size:13px;line-height:1.2}
-.soonLabel{flex-basis:100%;font:600 11px/1.4 Sans,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9e9281}
-.service{display:inline-flex;align-items:center;gap:8px;color:var(--ivory);font-weight:600;font-size:14px;white-space:nowrap}
-.service svg{width:22px;height:22px;flex:none}
-@media(max-width:700px){.soon{justify-content:center;text-align:center;margin-top:22px;gap:9px 16px}.soonLabel{font-size:10px}}
-.notify{margin-top:14px;font-size:14px}
-.notify svg{width:18px;height:18px}
+.stream{display:flex;gap:12px;margin-top:30px;align-items:center}
+.stream a{justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:40px;background:var(--ivory);color:var(--bg);font:600 16px/1 Sans,sans-serif;white-space:nowrap}
+.stream a:hover,.stream a:focus-visible{background:var(--light);transform:translateY(-1px)}
+.stream svg{width:23px;height:23px}
+.details .actions{margin-top:12px;gap:24px}
+.details .actions :is(.solid,.outline){min-width:0;min-height:44px;border:0;border-radius:0;padding:0;gap:8px;color:var(--gold);background:none;box-shadow:none;font-size:15px}
+.details .actions :is(.solid,.outline):hover{color:var(--light);transform:none}
+@media(max-width:960px){.stream{gap:9px;margin-top:22px}.stream a{min-height:48px;padding:0 16px;gap:8px;font-size:15px}.stream svg{width:21px;height:21px}}
+@media(max-width:700px){.stream{justify-content:center;margin-top:20px}.details .actions{margin-top:5px}}
+@media(max-width:370px),(min-width:701px) and (max-width:790px){.stream a{font-size:14px;padding-inline:12px;gap:6px}.stream svg{width:19px;height:19px}.details .actions{gap:18px}.details .actions :is(.solid,.outline){font-size:14px}}
 .credits{margin:22px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
 .credits b{margin:0 10px;color:#9e9281}
 .foot{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
 footer button{white-space:nowrap;flex:none}.foot a{display:inline-block;color:inherit}.foot a:hover{color:var(--gold)}
-@media(max-width:700px){.details{text-align:center}.notify{margin-top:12px;font-size:13px}.credits{font-size:12px}.credits b{display:block;height:0;overflow:hidden;margin:0}}
+@media(max-width:700px){.details{text-align:center}.credits{font-size:12px}.credits b{display:block;height:0;overflow:hidden;margin:0}}
+
+@media(max-width:520px){
+ header.wrap{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+ header nav{gap:clamp(12px,4.5vw,22px)}
+}
+@media(max-width:365px){
+ header.wrap{grid-template-columns:1fr auto}
+ header nav{grid-column:1;justify-content:space-between;margin-right:10px;gap:5px}
+}

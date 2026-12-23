@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merch — Ian Calvello</title>
+<meta name="description" content="Shop Ian Calvello merchandise. Pick a design, then choose what you’d like it printed on.">
+<link rel="canonical" href="https://iancalvello.com/merch/">
+<meta name="theme-color" content="#090f16">
+<link rel="icon" href="../images/album.webp">
+<script>
+  // Keep existing shared Spreadshop links working, including product and cart links.
+  if (location.hash.startsWith('#!/') || new URLSearchParams(location.search).has('shop')) {
+    document.documentElement.classList.add('shopping');
+  }
+</script>
+<style>
+@font-face{font-family:Sans;src:url(../fonts/dm-sans-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Sans;src:url(../fonts/dm-sans-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Display;src:url(../fonts/cormorant-garamond-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Display;src:url(../fonts/cormorant-garamond-600-italic.woff2);font-weight:600;font-style:italic;font-display:swap}
+:root{--gold:#f1c174;--ivory:#fff6e5;--ink:#090f16;--line:#ebd4a938;background:var(--ink);color:var(--ivory)}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.5 Sans,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+[hidden],.shopping #gallery,html:not(.shopping) #store{display:none}
+#gallery{min-height:100vh;min-height:100svh;background:url(../images/grain.svg),radial-gradient(ellipse 46% 88% at 95% -18%,#c58b4340,transparent),linear-gradient(122deg,transparent 51%,#e9bf7410 58%,transparent 68%),radial-gradient(ellipse at 55% 15%,#203141,#101c2a 51%,var(--ink) 90%)}
+.wrap{width:min(86%,1200px);margin:auto}
+header,nav{display:flex;align-items:center;justify-content:space-between}
+header{height:clamp(94px,8.3vw,120px);border-bottom:1px solid var(--line)}
+.signature{display:flex;align-items:center;min-height:44px;width:min(53vw,710px)}
+.signature img{display:block;width:100%;height:auto}
+nav{gap:clamp(22px,3vw,42px);font-size:.9375rem;font-weight:600}
+nav>*{display:flex;min-height:44px;align-items:center}
+nav [aria-current]{color:var(--gold);border-bottom:2px solid;padding-top:2px}
+main{text-align:center}
+h1{font:600 clamp(2.5rem,4.25vw,4rem)/1.07 Display,Georgia,serif;margin:clamp(30px,5vh,65px) 0 clamp(24px,4.4vh,48px);letter-spacing:-.025em}
+em{color:var(--gold)}
+.designs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.7vw,42px);margin:0;padding:0;list-style:none}
+.tile{display:block}
+.art{aspect-ratio:1.12;display:grid;grid-template:100% / 100%;place-items:center;background:url(../images/grain.svg),radial-gradient(ellipse at 50% 37%,#233041 0%,#0e1722 52%,#090e15 94%);box-shadow:inset 0 0 0 1px #dac6a32b,0 12px 28px #03071036;transition:box-shadow .25s}
+.art img{width:90%;height:89%;min-height:0;object-fit:contain;transition:transform .32s ease}
+.art img.lettering{width:88%}
+a.tile:is(:hover,:focus-visible) .art{box-shadow:inset 0 0 0 1px #f1c174bd,0 15px 32px #03071070}
+a.tile:is(:hover,:focus-visible) img{transform:scale(1.045)}
+.caption{display:block;margin-top:1.1rem;font:600 clamp(1.42rem,2.15vw,2rem)/1.1 Display,Georgia,serif}
+.action{display:block;margin-top:.55rem;color:var(--gold);font:600 .875rem/1.4 Sans,Arial,sans-serif}
+a.tile:is(:hover,:focus-visible) .action{text-decoration:underline;text-underline-offset:4px}
+.all{display:inline-flex;align-items:center;min-height:46px;margin:clamp(25px,5vh,62px) auto 16px;text-decoration:underline;text-underline-offset:6px;text-decoration-color:#f1c174a8;font-size:.96rem}
+.shopping{background:var(--ivory);color:#101923}
+.store-nav{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--ivory);justify-content:center;padding:3px 12px;border-bottom:1px solid var(--line)}
+.back{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+#shop-load{text-align:center;padding:10vh 18px}
+#shop-load a{color:#75480b;text-decoration:underline}
+@media(max-width:850px){
+  .wrap{width:91%}
+  .signature{width:49vw}
+  nav{gap:24px}
+}
+@media(max-width:700px){
+  header{flex-direction:column;justify-content:center;gap:8px;height:auto;padding-top:20px}
+  .signature{width:min(85%,420px)}
+  nav{gap:32px}
+  .wrap{width:min(90%,480px)}
+  h1{font-size:clamp(2rem,9vw,2.6rem);margin:24px 0 22px}
+  .designs{grid-template-columns:1fr;gap:14px}
+  .tile{display:grid;grid-template-columns:44% 1fr;align-items:center;text-align:left;gap:5%}
+  .art{aspect-ratio:1.15}
+  .caption{margin:0;font-size:clamp(1.32rem,5.8vw,1.75rem);text-wrap:balance}
+  .action{margin-top:.4rem}
+  .all{margin:20px 0}
+  .store-nav{gap:20px;font-size:.875rem;flex-wrap:wrap;row-gap:0}
+}
+@media(prefers-reduced-motion:reduce){.art,.art img{transition:none}a.tile:is(:hover,:focus-visible) img{transform:none}}
+</style>
+</head>
+<body>
+<div id="gallery">
+  <div class="wrap">
+    <header>
+      <a class="signature" href="../"><img src="../images/ian-calvello.svg" width="1128" height="106" alt="Ian Calvello home"></a>
+      <nav aria-label="Main"><a href="../">Music</a><a href="../#about">About</a><span aria-current="page">Merch</span></nav>
+    </header>
+    <main>
+      <h1>Choose a <em>design</em></h1>
+      <ul class="designs">
+        <li><a class="tile" href="?shop=1#!/all?mainDesignId=1059282328&amp;designName=For+What+It%E2%80%99s+Worth+%E2%80%94+Gold+Lettering">
+          <span class="art"><img class="lettering" src="../images/merch-gold-title.webp" alt="Gold album lettering"></span>
+          <span class="caption">For What It’s Worth<span class="action">Shop this design</span></span>
+        </a></li>
+        <li><a class="tile" href="?shop=1#!/all?mainDesignId=1059286852&amp;designName=Golden+Microphone">
+          <span class="art"><img src="../images/merch-golden-microphone.webp" alt=""></span>
+          <span class="caption">Golden Microphone<span class="action">Shop this design</span></span>
+        </a></li>
+        <li><a class="tile" href="?shop=1#!/all?mainDesignId=1059287207&amp;designName=After+the+Show">
+          <span class="art"><img src="../images/merch-stage-chair.webp" alt="Jacket and tie draped over a chair on stage"></span>
+          <span class="caption">After the Show<span class="action">Shop this design</span></span>
+        </a></li>
+      </ul>
+      <a class="all" href="?shop=1#!/all">View All Merchandise</a>
+      <noscript><p><a href="https://ian-calvello.myspreadshop.com/designs">Browse designs on Spreadshop</a></p></noscript>
+    </main>
+  </div>
+</div>
+<div id="store">
+  <nav class="store-nav" aria-label="Store"><a class="back" href="./">Back to Designs</a><a href="../">Music</a><a href="../#about">About</a></nav>
+  <div id="myShop"><div id="shop-load"><p id="loading" role="status">Loading the shop…</p><a id="direct" href="https://ian-calvello.myspreadshop.com/">Open the store directly</a></div></div>
+</div>
+<script>
+if (document.documentElement.classList.contains('shopping')) {
+  const prefix='https://ian-calvello.myspreadshop.com';
+  if (location.hash.startsWith('#!/all?')) document.getElementById('direct').href=prefix+location.hash.slice(2);
+  window.spread_shop_config={shopName:'ian-calvello',locale:'us_US',prefix,baseId:'myShop',updateMetadata:false,usePushState:false};
+  function fallback() {
+    const msg=document.getElementById('loading');
+    if(msg)msg.textContent='Having trouble loading the shop?';
+  }
+  const script=document.createElement('script');
+  script.src=prefix+'/shopfiles/shopclient/shopclient.nocache.js';
+  script.onerror=fallback;
+  setTimeout(fallback,12000);
+  document.body.appendChild(script);
+}
+</script>
+</body>
+</html>
